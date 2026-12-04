@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-04T06:24:16+09:00",
+ "updated": "2026-12-04T20:03:26+09:00",
  "source": "PR TIMES（タイトル・期間・リンクのみ）",
  "events": {
   "2": [
@@ -270,6 +270,18 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000001913.000006521.html",
+    "fetched": "2026-12-04"
+   }
+  ],
+  "41": [
+   {
+    "title": "【コートヤード・バイ・マリオット 白馬】北アルプスの自然の恵みと白馬の雪景色を表現冬季限定カクテル・モクテルを発売",
+    "shortTitle": "北アルプスの自然の恵みと白馬の雪景色を表現冬季限定カクテル・モクテル",
+    "start": "2026-12-04",
+    "end": "2027-02-28",
+    "kind": "restaurant",
+    "sourceName": "PR TIMES",
+    "url": "https://prtimes.jp/main/html/rd/p/000001944.000006521.html",
     "fetched": "2026-12-04"
    }
   ],
@@ -717,6 +729,30 @@
     "fetched": "2026-12-04"
    }
   ],
+  "148": [
+   {
+    "title": "【ヒルトン東京お台場】リニューアル後初のストロベリースイーツビュッフェ「WISH UPON A STRAWBERRY」…",
+    "shortTitle": "リニューアル後初のストロベリースイーツビュッフェ「WISH UPON A STRAWB…",
+    "start": "2027-01-23",
+    "end": "2027-02-14",
+    "kind": "restaurant",
+    "sourceName": "PR TIMES",
+    "url": "https://prtimes.jp/main/html/rd/p/000002220.000016207.html",
+    "fetched": "2026-12-04"
+   }
+  ],
+  "149": [
+   {
+    "title": "【ヒルトン東京お台場】リニューアル後初のストロベリースイーツビュッフェ「WISH UPON A STRAWBERRY」…",
+    "shortTitle": "リニューアル後初のストロベリースイーツビュッフェ「WISH UPON A STRAWB…",
+    "start": "2027-01-23",
+    "end": "2027-02-14",
+    "kind": "restaurant",
+    "sourceName": "PR TIMES",
+    "url": "https://prtimes.jp/main/html/rd/p/000002220.000016207.html",
+    "fetched": "2026-12-04"
+   }
+  ],
   "153": [
    {
     "title": "【ヒルトン成田】ブランド苺2銘柄の食べ比べ×本格フレンチビュッフェ 「ビストロ・マルシェ～ストロベリー＆ショコラ～」を…",
@@ -943,6 +979,18 @@
     "fetched": "2026-12-04"
    }
   ],
+  "204": [
+   {
+    "title": "ANAインターコンチネンタル石垣リゾート3泊で1泊分無料、石垣島のラグジュアリーリゾートで叶える贅沢な島時間",
+    "shortTitle": "3泊で1泊分無料、石垣島のラグジュアリーリゾートで叶える贅沢な島時間",
+    "start": "2026-12-04",
+    "end": "2026-12-31",
+    "kind": "event",
+    "sourceName": "PR TIMES",
+    "url": "https://prtimes.jp/main/html/rd/p/000000069.000009454.html",
+    "fetched": "2026-12-04"
+   }
+  ],
   "205": [
    {
     "title": "キンプトン新宿東京 旬のいちごアフタヌーンティーがスタート！ ブーケから届くとろけるハート型いちごスイーツや、本格ブリ…",
@@ -1163,16 +1211,6 @@
   ],
   "270": [
    {
-    "title": "【フォーシーズンズホテル東京大手町】北ヨーロッパのクリスマスをお届け。フェスティブ アフタヌーンティー2026年10月…",
-    "shortTitle": "北ヨーロッパのクリスマスをお届け。フェスティブ アフタヌーンティー2026年",
-    "start": "2026-11-16",
-    "end": "2027-01-06",
-    "kind": "afternoonTea",
-    "sourceName": "PR TIMES",
-    "url": "https://prtimes.jp/main/html/rd/p/000000378.000080380.html",
-    "fetched": "2026-12-04"
-   },
-   {
     "title": "【フォーシーズンズホテル東京大手町】フォーシーズンズホテルで過ごすクリスマス",
     "shortTitle": "フォーシーズンズホテルで過ごすクリスマス",
     "start": "2026-12-24",
@@ -1214,16 +1252,6 @@
     "kind": "afternoonTea",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000218.000057605.html",
-    "fetched": "2026-12-04"
-   },
-   {
-    "title": "【パーク ハイアット 京都】「ザ リビングルーム」×発酵エイジングケア*ブランド「FAS」心華やぐフェスティブ期間を彩…",
-    "shortTitle": "「ザ リビングルーム」×発酵エイジングケア*ブランド「FAS」心華やぐフェスティブ期間…",
-    "start": "2026-12-01",
-    "end": "2027-01-15",
-    "kind": "afternoonTea",
-    "sourceName": "PR TIMES",
-    "url": "https://prtimes.jp/main/html/rd/p/000000088.000070995.html",
     "fetched": "2026-12-04"
    }
   ],
