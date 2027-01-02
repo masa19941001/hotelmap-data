@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2027-01-01T11:20:15+09:00",
+ "updated": "2027-01-02T11:21:42+09:00",
  "source": "PR TIMES（タイトル・期間・リンクのみ）",
  "events": {
   "10": [
@@ -12,7 +12,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000001945.000006521.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "13": [
@@ -24,7 +24,7 @@
     "kind": "afternoonTea",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000003015.000011305.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "15": [
@@ -36,7 +36,7 @@
     "kind": "event",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000002709.000030117.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "17": [
@@ -48,7 +48,7 @@
     "kind": "stay",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000002438.000023303.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "18": [
@@ -60,7 +60,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000002929.000011305.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【JWマリオット・ホテル東京】MoN Takanawa「Feel the Sound」展とのコラボレーションを開催 音…",
@@ -70,7 +70,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000002947.000011305.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【JWマリオット・ホテル東京】セイボリーからスイーツまで旬の苺を贅沢に使用 「JW ストロベリー アフタヌーンティー」…",
@@ -80,7 +80,7 @@
     "kind": "afternoonTea",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000002979.000011305.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【JWマリオット・ホテル東京】チョコレートギフトからアフタヌーンティー、スパまでバレンタインプロモーションを館内5施設…",
@@ -90,7 +90,7 @@
     "kind": "afternoonTea",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000003003.000011305.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "22": [
@@ -102,7 +102,7 @@
     "kind": "event",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000001920.000005631.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "23": [
@@ -114,7 +114,7 @@
     "kind": "afternoonTea",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000003015.000011305.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "24": [
@@ -126,7 +126,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000001947.000006521.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "25": [
@@ -138,7 +138,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000112.000067062.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "28": [
@@ -150,7 +150,7 @@
     "kind": "event",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000002930.000011305.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "31": [
@@ -162,7 +162,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000293.000015667.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "37": [
@@ -174,7 +174,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000002962.000011305.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【ウェスティンホテル横浜】神奈川の恵みを生かした2027年バレンタイン限定ショコラが登場",
@@ -184,7 +184,7 @@
     "kind": "event",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000003004.000011305.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "40": [
@@ -196,7 +196,7 @@
     "kind": "stay",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000001919.000006521.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "41": [
@@ -208,7 +208,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000001944.000006521.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "43": [
@@ -220,7 +220,7 @@
     "kind": "event",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000001915.000006521.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "44": [
@@ -232,7 +232,7 @@
     "kind": "stay",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000002990.000011305.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【コートヤード・バイ・マリオット福井】県内最高層のホテルラウンジに、「ふくい応援ポケモン」カイリューの世界が広がる！",
@@ -242,7 +242,7 @@
     "kind": "event",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000002989.000011305.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "52": [
@@ -254,7 +254,7 @@
     "kind": "afternoonTea",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000404.000031330.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【浜松マリオットホテル】冬を味わうみぞれ鍋御膳「雪見膳」と“体験型和スイーツ”「色彩団子 ～和（なごみ）～」の ご予約…",
@@ -264,7 +264,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000405.000031330.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "59": [
@@ -276,7 +276,7 @@
     "kind": "event",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000002992.000011305.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "60": [
@@ -288,7 +288,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000002966.000011305.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【セント レジス ホテル 大阪】苺の甘い誘惑、ルージュのときめき。「セントレジスアフタヌーンティー ストロベリー・イン…",
@@ -298,7 +298,7 @@
     "kind": "afternoonTea",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000003019.000011305.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "62": [
@@ -310,7 +310,7 @@
     "kind": "stay",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000002470.000023303.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【大阪マリオット都ホテル】台湾・薬膳料理研究家 宮武氏監修の本格台湾料理が登場！ランチはストロベリースイーツ、ディナー…",
@@ -320,7 +320,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000002462.000023303.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "63": [
@@ -332,7 +332,7 @@
     "kind": "afternoonTea",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000074.000010086.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【ウェスティンホテル大阪】料理長とともに山口へ。旅と美食が繋がる3年目の『山口県フェア』開催",
@@ -342,7 +342,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000072.000010086.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【ウェスティンホテル大阪】1日10食限定「あまおういちごプリンセスパフェ」あまおうのドレスを纏ったプリンセスが登場！可…",
@@ -352,7 +352,7 @@
     "kind": "event",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000075.000010086.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "64": [
@@ -364,7 +364,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000002479.000023303.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【シェラトン都ホテル大阪】開業以来の人気メニューが食べ放題！選べるメインディッシュとア・ラ・カルトを堪能する「オーダー…",
@@ -374,7 +374,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000002472.000023303.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【シェラトン都ホテル大阪】オマール海老や河内鴨、ディナーにはズワイガニや蝦夷鮑も登場！冬の贅沢食材を味わうフレンチコー…",
@@ -384,7 +384,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000002478.000023303.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "65": [
@@ -396,7 +396,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000001938.000006521.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【コートヤード・バイ・マリオット 新大阪ステーション】4種の岩手県産りんごが彩る“りんごづくし”の冬限定ハイティー「M…",
@@ -406,7 +406,7 @@
     "kind": "event",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000001923.000006521.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【コートヤード・バイ・マリオット 新大阪ステーション】冬限定「FLAKY APPLE BURGER(フレイキー アップ…",
@@ -416,7 +416,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000001933.000006521.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【コートヤード・バイ・マリオット 新大阪ステーション】Around Japan vol.30「Discover Miy…",
@@ -426,7 +426,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000001926.000006521.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【コートヤード・バイ・マリオット 新大阪ステーション】和歌山の有田、湯浅の食材をアメリカン料理で堪能する冬限定ディナー…",
@@ -436,7 +436,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000001927.000006521.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "82": [
@@ -448,7 +448,7 @@
     "kind": "event",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000002468.000023303.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "85": [
@@ -460,7 +460,7 @@
     "kind": "stay",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000002996.000011305.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "93": [
@@ -472,7 +472,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000002984.000011305.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "97": [
@@ -484,7 +484,7 @@
     "kind": "afternoonTea",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000862.000010391.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "104": [
@@ -496,7 +496,7 @@
     "kind": "event",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000001920.000006521.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【琵琶湖マリオットホテル】淡い色合いが印象的な白いちごと滋賀の恵みを味わう、優美なアフタヌーンティー「White El…",
@@ -506,7 +506,7 @@
     "kind": "afternoonTea",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000001936.000006521.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "106": [
@@ -518,7 +518,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000001922.000006521.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "109": [
@@ -530,7 +530,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000003007.000011305.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【シェラトングランドホテル広島】スイーツブッフェ「Strawberry Addict（ストロベリーアディクト）」開催｜…",
@@ -540,7 +540,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000002993.000011305.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "115": [
@@ -552,7 +552,7 @@
     "kind": "event",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000003011.000011305.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "120": [
@@ -564,7 +564,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000050.000119016.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "122": [
@@ -576,7 +576,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000075.000027869.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【長崎マリオットホテル】ストロベリーアフタヌーンティー、12月27日から",
@@ -586,7 +586,7 @@
     "kind": "afternoonTea",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000078.000027869.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "126": [
@@ -598,7 +598,7 @@
     "kind": "event",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000002963.000011305.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "127": [
@@ -610,7 +610,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000027.000082872.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【シェラトン沖縄サンマリーナリゾート】～琉球舞踊・エイサー・獅子舞とカウントダウン花火で迎える新年年末～年始特別イベン…",
@@ -620,7 +620,7 @@
     "kind": "event",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000026.000082872.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【シェラトン沖縄サンマリーナリゾート】～北海道と沖縄、南北の味覚を楽しむ冬春のランチ＆ディナービュッフェを開催！",
@@ -630,7 +630,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000030.000082872.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "147": [
@@ -642,7 +642,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000254.000031000.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "149": [
@@ -654,7 +654,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000002226.000016207.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【ヒルトン東京お台場】いちごとチョコレートが紡ぐ、甘くロマンティックな世界「Strawberry & Chocolat…",
@@ -664,7 +664,7 @@
     "kind": "afternoonTea",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000002221.000016207.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【ヒルトン東京お台場】リニューアル後初のストロベリースイーツビュッフェ「WISH UPON A STRAWBERRY」…",
@@ -674,7 +674,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000002220.000016207.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "154": [
@@ -686,7 +686,7 @@
     "kind": "afternoonTea",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000071.000115530.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "160": [
@@ -698,7 +698,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000165.000034342.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "161": [
@@ -710,7 +710,7 @@
     "kind": "afternoonTea",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000012.000179859.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "167": [
@@ -722,7 +722,7 @@
     "kind": "afternoonTea",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000031.000153254.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "ラ・メゾン・デュ・ショコラ × ウォルドーフ・アストリア大阪 メゾン初、日本のホテルとのアフタヌーンティー コラボレー…",
@@ -732,7 +732,7 @@
     "kind": "afternoonTea",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000067.000108726.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "ウォルドーフ・アストリア大阪 × ラ・メゾン・デュ・ショコラ「スイート クチュール アフタヌーンティー」",
@@ -742,7 +742,7 @@
     "kind": "afternoonTea",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000033.000153254.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "172": [
@@ -754,7 +754,7 @@
     "kind": "afternoonTea",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000094.000087710.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "176": [
@@ -766,7 +766,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000056.000060961.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【ヒルトン沖縄北谷リゾート】フェスティブシーズン2026 - 2027",
@@ -776,7 +776,7 @@
     "kind": "event",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000057.000060961.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【ダブルツリーbyヒルトン沖縄北谷リゾート】ランチ＆スイーツビュッフェ『アラビアン・ストロベリービュッフェ ～紅い宝石…",
@@ -786,7 +786,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000019.000054501.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "177": [
@@ -798,7 +798,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000019.000054501.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "194": [
@@ -810,7 +810,7 @@
     "kind": "event",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000031.000164727.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "200": [
@@ -822,7 +822,7 @@
     "kind": "event",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000015.000180629.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【インターコンチネンタル横浜Pier 8】年越しも元旦も、アクティビティを満喫する宿泊プラン販売開始",
@@ -832,7 +832,7 @@
     "kind": "stay",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000014.000180629.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "205": [
@@ -844,7 +844,7 @@
     "kind": "afternoonTea",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000158.000071974.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "207": [
@@ -856,7 +856,7 @@
     "kind": "stay",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000002569.000016682.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "211": [
@@ -868,7 +868,7 @@
     "kind": "stay",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000072.000116513.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【ホテルインディゴ犬山有楽苑】冬灯りの甘味小路 スイーツビュッフェ",
@@ -878,7 +878,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000071.000116513.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【ホテルインディゴ犬山有楽苑】犬山 冬庭遊山（とうていゆさん）アフタヌーンティー",
@@ -888,7 +888,7 @@
     "kind": "afternoonTea",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000070.000116513.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "213": [
@@ -900,7 +900,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000052.000117222.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【voco大阪セントラル】花々が彩る「ボタニカル・いちごアフタヌーンティー～お茶の饗宴～」を2027年1月9日（土）よ…",
@@ -910,7 +910,7 @@
     "kind": "afternoonTea",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000054.000117222.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "238": [
@@ -922,7 +922,7 @@
     "kind": "stay",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000990.000053012.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "259": [
@@ -934,7 +934,7 @@
     "kind": "event",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000002365.000005118.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "261": [
@@ -946,7 +946,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000129.000017632.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "265": [
@@ -958,7 +958,7 @@
     "kind": "event",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000032.000132766.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【ジャヌ東京】果実とハーブが響き合う、豊かなショコラの世界へ。2027年バレンタイン ショコラコレクションといちごとシ…",
@@ -968,7 +968,7 @@
     "kind": "afternoonTea",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000033.000132766.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "269": [
@@ -980,7 +980,7 @@
     "kind": "afternoonTea",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000400.000080380.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "270": [
@@ -992,7 +992,7 @@
     "kind": "afternoonTea",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000399.000080380.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "276": [
@@ -1004,7 +1004,7 @@
     "kind": "stay",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000140.000034401.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "279": [
@@ -1016,7 +1016,7 @@
     "kind": "afternoonTea",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000104.000069488.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "282": [
@@ -1028,7 +1028,7 @@
     "kind": "event",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000053.000145111.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "283": [
@@ -1040,7 +1040,7 @@
     "kind": "afternoonTea",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000397.000080380.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "285": [
@@ -1052,7 +1052,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000461.000047917.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【ザ・カハラ・ホテル＆リゾート 横浜】14粒のいちごが描く、華やかなピラミッド「ストロベリー・オン・ザ・シンパンケーキ」",
@@ -1062,7 +1062,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000464.000047917.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【ザ・カハラ・ホテル＆リゾート 横浜】冬の味覚に、春の訪れを感じる彩りを添えて。日本料理 華暦 ランチコース「旬華～早…",
@@ -1072,7 +1072,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000452.000047917.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【ザ・カハラ・ホテル＆リゾート 横浜】春を待つ季節、いちごが誘う甘美な世界「ストロベリーアフタヌーンティー」2027年…",
@@ -1082,7 +1082,7 @@
     "kind": "afternoonTea",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000463.000047917.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【ザ・カハラ・ホテル＆リゾート 横浜】花と緑の祭典を、横浜の旅に。「GREEN×EXPO 2027入場ペアチケット付ス…",
@@ -1092,7 +1092,7 @@
     "kind": "stay",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000458.000047917.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "294": [
@@ -1104,7 +1104,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000045.000149320.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【ハイアット リージェンシー 東京】大切な人へ想いを届けるバレンタイン苺のスイーツや限定カクテル、心ほどけるスパギフト…",
@@ -1114,7 +1114,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000043.000149320.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "296": [
@@ -1126,7 +1126,7 @@
     "kind": "event",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000015.000153246.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "熊本県と鳥取県の食とお酒が銀座で共演 ハイアット セントリック 銀座 東京 1月28日（木）に一夜限りのトークイベント…",
@@ -1136,7 +1136,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000149.000035058.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "ハイアット セントリック 銀座 東京 大切な“推し”に、甘い想いを。大人の推し活を彩るバレンタイン限定ショコラスイーツ…",
@@ -1146,7 +1146,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000150.000035058.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "299": [
@@ -1158,7 +1158,7 @@
     "kind": "event",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000047.000033799.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【ハイアット リージェンシー 箱根 リゾート&スパ】20周年アニバーサリーイヤーを彩る「開運招福アフタヌーンティー」が…",
@@ -1168,7 +1168,7 @@
     "kind": "afternoonTea",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000046.000033799.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【ハイアット リージェンシー 箱根 リゾート&スパ】「ダイニングルーム – フレンチ」が贈る20周年記念ディナーコース…",
@@ -1178,7 +1178,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000045.000033799.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【ハイアット リージェンシー 箱根 リゾート&スパ】河豚や地魚の旨みを堪能する縁起の良い会席コース「福」が12月より登場",
@@ -1188,7 +1188,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000044.000033799.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "300": [
@@ -1200,7 +1200,7 @@
     "kind": "afternoonTea",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000075.000053527.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "303": [
@@ -1212,7 +1212,7 @@
     "kind": "event",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000111.000036993.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【ハイアット リージェンシー 京都】美食とともに祝う、フェスティブシーズン 2026–2027 各レストランの特別メニ…",
@@ -1222,7 +1222,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000112.000036993.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "【ハイアット リージェンシー 京都】ホテル最後の苺ブッフェ。「ストロベリー アフタヌーンティーブッフェ ファイナル 2…",
@@ -1232,7 +1232,7 @@
     "kind": "afternoonTea",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000115.000036993.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ],
   "308": [
@@ -1244,7 +1244,7 @@
     "kind": "restaurant",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000064.000119036.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    },
    {
     "title": "発酵素材とカカオの出会いを楽しむ｜グランド ハイアット 福岡のバレンタインデー＆ホワイトデーコレクション 2027",
@@ -1254,7 +1254,7 @@
     "kind": "event",
     "sourceName": "PR TIMES",
     "url": "https://prtimes.jp/main/html/rd/p/000000065.000119036.html",
-    "fetched": "2027-01-01"
+    "fetched": "2027-01-02"
    }
   ]
  }
